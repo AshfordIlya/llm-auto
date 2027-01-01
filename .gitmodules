@@ -1,0 +1,21 @@
+[submodule "graphics"]
+	path = graphics
+	url = git@github.com:AshfordIlya/graphics.git
+[submodule "wayland"]
+	path = wayland
+	url = git@github.com:AshfordIlya/wayland.git
+[submodule "shared"]
+	path = shared
+	url = git@github.com:AshfordIlya/shared.git
+[submodule "alchemy"]
+	path = alchemy
+	url = git@github.com:AshfordIlya/alchemy.git
+[submodule "apps"]
+	path = apps
+	url = git@github.com:AshfordIlya/apps.git
+[submodule "grimoire"]
+	path = grimoire
+	url = git@github.com:AshfordIlya/GRIMOIRE.git
+[submodule "oceans"]
+	path = oceans
+	url = git@github.com:AshfordIlya/oceans.git
